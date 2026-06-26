@@ -1,0 +1,8 @@
+{
+  "estado": "OK",
+  "servicio": "API de Votaciones",
+  "version": "1.0.3",
+  "puerto": 3000,
+  "timestamp": "2026-04-08T14:32:00Z",
+  "uptime_segundos": 45218
+}

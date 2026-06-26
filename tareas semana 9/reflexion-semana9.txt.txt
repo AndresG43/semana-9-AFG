@@ -1,0 +1,11 @@
+
+1. Un servidor es la base invisible que sostiene una plataforma comunitaria. 
+2. Si no es estable, la gente pierde confianza cada vez que la página se cae. 
+3. La estabilidad permite que todos participen, sin importar la hora o el lugar. 
+4. La seguridad cuida la información de quienes confían en la plataforma. 
+5. Un servidor mal protegido puede exponer datos o permitir manipulaciones. 
+6. Aprender de logs y monitoreo me enseña a prevenir fallos antes que ocurran. 
+7. Usar datos ficticios y permisos correctos es un acto de responsabilidad. 
+8. Mantener un servidor funcionando es como cuidar una plaza pública digital. 
+9. Si la plaza está cerrada o es insegura, la comunidad deja de reunirse. 
+10. Por eso, estabilidad y seguridad no son técnicas: son respeto a la comunidad. 
